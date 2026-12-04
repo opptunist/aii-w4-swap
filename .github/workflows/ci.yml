@@ -14,11 +14,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install PyTorch CPU & Safetensors
+      - name: Install PyTorch CPU, NumPy & Safetensors
         run: |
           python -m pip install --upgrade pip
+          pip install numpy safetensors
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install safetensors
       - name: Run Core & ComfyUI Node CPU Tests
         run: |
           PYTHONPATH=. python tests/test_core_cpu.py
