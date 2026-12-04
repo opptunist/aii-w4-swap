@@ -46,6 +46,8 @@ aii-w4-swap/
 │   └── workflow_wan22_28b_24gb.json
 ├── tests/
 │   └── test_core_cpu.py      # End-to-end CPU unit + ComfyUI node + safetensors parsing suite
+├── notebooks/
+│   └── aii_w4_swap_l4_pro_verify.ipynb  # Reproducible GPU verification notebook (Colab L4 / Kaggle T4)
 ├── .github/workflows/ci.yml  # GitHub Actions CPU CI
 └── pyproject.toml
 ```
