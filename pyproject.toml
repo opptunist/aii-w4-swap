@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aii-w4-swap"
+version = "0.2.0"
+description = "Hadamard-SVDQuant W4 + Dynamic FP8/INT8 Tensor Core execution and zero-repack Sparse-SVD SQLite Multi-LoRA Hot-Swapping for 6B-28B Diffusion Transformers."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.26.0",
+]
+
+[project.urls]
+Showcase = "https://huggingface.co/spaces/emxea/aii-architecture-showcase"
